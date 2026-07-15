@@ -5,11 +5,8 @@ __pycache__/
 .venv/
 
 # Runtime data created by autonomous runs
-.sts2_autoplay/audit.jsonl
-.sts2_autoplay/session.json
-.sts2_autoplay/memory/
-.sts2_autoplay/harnesses/
-.sts2_autoplay/metrics.jsonl
+.sts2_autoplay/
+.test-harness/
 
 # .NET build outputs
 STS2MCP-main/bin/
