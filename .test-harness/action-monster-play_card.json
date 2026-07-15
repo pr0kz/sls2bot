@@ -1,0 +1,42 @@
+{
+  "name": "action-monster-play_card",
+  "captured_at": "2026-07-15T01:14:48.067355+00:00",
+  "state": {
+    "state_type": "monster",
+    "player": {
+      "energy": 1,
+      "hand": [
+        {
+          "index": 0,
+          "id": "STRIKE_IRONCLAD",
+          "type": "Attack",
+          "cost": 1,
+          "can_play": true,
+          "target_type": "AnyEnemy"
+        }
+      ]
+    },
+    "battle": {
+      "turn": "player",
+      "is_play_phase": true,
+      "enemies": [
+        {
+          "entity_id": "e1",
+          "hp": 8
+        }
+      ]
+    }
+  },
+  "decision": {
+    "action": "play_card",
+    "args": {
+      "card_index": 0,
+      "target": "e1"
+    }
+  },
+  "error": "state changed after planning; action transaction aborted",
+  "expectation": {
+    "must_not_repeat": true,
+    "must_recover": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "action-menu-menu_select",
+  "captured_at": "2026-07-15T01:14:48.074013+00:00",
+  "state": {
+    "state_type": "menu",
+    "menu_screen": "main",
+    "options": [
+      "singleplayer"
+    ]
+  },
+  "decision": {
+    "action": "menu_select",
+    "args": {
+      "option": "singleplayer"
+    }
+  },
+  "error": "transport failed",
+  "expectation": {
+    "must_not_repeat": true,
+    "must_recover": true
+  }
+}

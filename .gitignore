@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Runtime data created by autonomous runs
+.sts2_autoplay/audit.jsonl
+.sts2_autoplay/session.json
+.sts2_autoplay/memory/
+.sts2_autoplay/harnesses/
+.sts2_autoplay/metrics.jsonl
+
+# .NET build outputs
+STS2MCP-main/bin/
+STS2MCP-main/obj/
+STS2MCP-main/out/
+
+# Editor files
+.vscode/
+.idea/
